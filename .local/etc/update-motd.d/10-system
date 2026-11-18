@@ -27,6 +27,7 @@ REMOTEIP=$(curl --fail --ipv4 --max-time 3 -s https://ifconfig.me 2>/dev/null)
 
 
 printf "\n"
+printf "${BLUE}pc model${RESET}:   %s\n" "$(cat /sys/class/dmi/id/product_name)"
 printf "${BLUE}distro${RESET}:     %s\n" "${DISTRO}"
 printf "${BLUE}kernel${RESET}:     %s\n" "$(uname -r)"
 printf "${BLUE}cpu${RESET}:        %s\n" "${CPU_MODEL}"
