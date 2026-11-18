@@ -12,6 +12,8 @@ export OSH='/home/luca/.oh-my-bash'
 #OSH_THEME="powerline-plain"
 OSH_THEME="zork"
 
+source $HOME/.local/bin/skeeper_cli.sh
+
 # If you set OSH_THEME to "random", you can ignore themes you don't like.
 # OMB_THEME_RANDOM_IGNORED=("powerbash10k" "wanelo")
 
@@ -163,3 +165,6 @@ fi
 
 # fzf
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
+
+
+
