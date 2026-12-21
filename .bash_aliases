@@ -23,4 +23,4 @@ alias lg="lazygit"
 alias gitconflict="~/.local/bin/git-conflict-solver.sh"
 alias dotfile="git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 
-alias sr='skeeper_restore'
+alias skeeper='skeeper_restore'
