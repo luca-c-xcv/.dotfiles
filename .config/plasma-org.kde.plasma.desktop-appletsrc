@@ -82,7 +82,7 @@ immutability=1
 plugin=org.kde.plasma.digitalclock
 
 [Containments][2][Applets][20][Configuration]
-PreloadWeight=87
+PreloadWeight=100
 popupHeight=500
 popupWidth=440
 
@@ -483,7 +483,7 @@ immutability=1
 plugin=org.kde.plasma.volume
 
 [Containments][8][Applets][15][Configuration]
-PreloadWeight=52
+PreloadWeight=62
 
 [Containments][8][Applets][15][Configuration][General]
 migrated=true
@@ -530,28 +530,28 @@ immutability=1
 plugin=org.kde.plasma.bluetooth
 
 [Containments][8][Applets][25][Configuration]
-PreloadWeight=71
+PreloadWeight=86
 
 [Containments][8][Applets][32]
 immutability=1
 plugin=org.kde.plasma.mediacontroller
 
 [Containments][8][Applets][32][Configuration]
-PreloadWeight=29
+PreloadWeight=0
 
 [Containments][8][Applets][43]
 immutability=1
 plugin=org.kde.plasma.wacomtablet
 
 [Containments][8][Applets][43][Configuration]
-PreloadWeight=55
+PreloadWeight=47
 
 [Containments][8][Applets][44]
 immutability=1
 plugin=org.kde.plasma.weather
 
 [Containments][8][Applets][44][Configuration]
-PreloadWeight=75
+PreloadWeight=80
 configMigrated=true
 
 [Containments][8][Applets][44][Configuration][Appearance]
@@ -589,5 +589,5 @@ scaleIconsToFit=true
 shownItems=org.kde.plasma.volume,Fcitx,org.kde.plasma.weather
 
 [ScreenMapping]
-itemsOnDisabledScreens=0,49c6e349-a1b4-4741-9ae3-313f34a54bf6,6,desktop:/Hardware Report.pdf,desktop:/lorouter_data,desktop:/Creare un nuovo db da 0,desktop:/_usr_bin_plasmashell.1000.crash,desktop:/kde_backup,desktop:/Create a mirror instance.pdf
-screenMapping=desktop:/lorouter_data,0,41a195c9-c751-49a2-97ec-971d28aac226,desktop:/kde_backup,0,41a195c9-c751-49a2-97ec-971d28aac226,desktop:/myabims,0,41a195c9-c751-49a2-97ec-971d28aac226,desktop:/LoBanner,0,41a195c9-c751-49a2-97ec-971d28aac226
+itemsOnDisabledScreens=0,49c6e349-a1b4-4741-9ae3-313f34a54bf6,6,desktop:/kde_backup,desktop:/Creare un nuovo db da 0,desktop:/_usr_bin_plasmashell.1000.crash,desktop:/lorouter_data,desktop:/Hardware Report.pdf,desktop:/Create a mirror instance.pdf
+screenMapping=desktop:/lorouter_data,0,41a195c9-c751-49a2-97ec-971d28aac226,desktop:/kde_backup,0,41a195c9-c751-49a2-97ec-971d28aac226
