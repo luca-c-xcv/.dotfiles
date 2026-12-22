@@ -1,0 +1,193 @@
+{
+  "monitors": {
+    "eDP-1": "eDP-1,disable",
+    "DVI-I-1": "DVI-I-1,1920x1080@60.00,7680x0,1.00",
+    "DVI-I-2": "DVI-I-2,1920x1080@60.00,5760x0,1.00"
+  },
+  "input": {
+    "accel_profile": "adaptive",
+    "scroll_factor": "1.2000000000000002",
+    "kb_variant": "altgr-intl"
+  },
+  "devices": {},
+  "accent": "#8ab4f8",
+  "idle": {
+    "lock": 5,
+    "dpms": 10,
+    "suspend": 120
+  },
+  "gaps": {},
+  "activeOpacity": 1,
+  "inactiveOpacity": 0.9,
+  "ui": {
+    "fontSize": 12
+  },
+  "widgets": {
+    "stats": true,
+    "media": true,
+    "weather": true
+  },
+  "weather": {
+    "city": "Ponsacco, IT",
+    "units": "C"
+  },
+  "night": {
+    "temp": 4000
+  },
+  "muted": {},
+  "favorites": [
+    "brave-browser",
+    "thunderbird_thunderbird",
+    "teams-for-linux_teams-for-linux",
+    "epp.package.jee",
+    "dbeaver-ce_dbeaver-ce"
+  ],
+  "recents": [
+    "org.kde.discover",
+    "obsidian_obsidian",
+    "epp.package.jee",
+    "org.kde.konsole",
+    "spotify",
+    "brave-bfkhhpicndnmmndblmefhojgcmcfkcml-Default",
+    "thunderbird_thunderbird",
+    "teams-for-linux_teams-for-linux"
+  ],
+  "bar": {
+    "order": [
+      "stats",
+      "sep",
+      "weather",
+      "usb",
+      "caffeine",
+      "night",
+      "camera",
+      "mic",
+      "sep",
+      "network",
+      "bluetooth",
+      "brightness",
+      "volume",
+      "battery",
+      "sep",
+      "more",
+      "tray",
+      "clock",
+      "bell",
+      "gear",
+      "power"
+    ],
+    "hidden": [],
+    "overflow": [],
+    "order2": [
+      "stats",
+      "sep",
+      "weather",
+      "usb",
+      "caffeine",
+      "night",
+      "camera",
+      "mic",
+      "sep",
+      "network",
+      "bluetooth",
+      "brightness",
+      "volume",
+      "battery",
+      "sep",
+      "more",
+      "tray",
+      "clock",
+      "bell",
+      "gear",
+      "power"
+    ],
+    "hidden2": [
+      "stats",
+      "weather",
+      "usb",
+      "caffeine",
+      "night",
+      "camera",
+      "mic",
+      "network",
+      "bluetooth",
+      "brightness",
+      "volume",
+      "battery",
+      "more",
+      "tray",
+      "gear",
+      "power"
+    ],
+    "overflow2": [],
+    "trayHidden": [
+      "blueman",
+      "nm-applet"
+    ],
+    "showDate": true,
+    "clock24": true,
+    "clockSeconds": false,
+    "dateFormat": "ddd d MMM yyyy",
+    "primary": "DVI-I-1",
+    "secondary": true,
+    "autoColor": true,
+    "shape": "single",
+    "position": "top",
+    "wsStyle": "icons",
+    "wsOwnOnly": true,
+    "iconSize": 11,
+    "compact": true,
+    "autoHide": false,
+    "margin": 0,
+    "radius": 17,
+    "opacity": 0.9
+  },
+  "notif": {
+    "sound": true,
+    "schedule": false,
+    "from": "22:00",
+    "to": "07:00",
+    "rules": {}
+  },
+  "slideshow": {
+    "enabled": false,
+    "minutes": 30,
+    "shuffle": true
+  },
+  "secrets": {
+    "provider": "auto"
+  },
+  "quick": {
+    "order": [
+      "wifi",
+      "bluetooth",
+      "dnd",
+      "power",
+      "night",
+      "caffeine",
+      "animations",
+      "blur",
+      "theme"
+    ],
+    "hidden": []
+  },
+  "rules": [],
+  "power": {
+    "lidManage": true,
+    "lidBattery": "suspend",
+    "lidAc": "suspend",
+    "lidDocked": "nothing",
+    "lidLock": true,
+    "dockedScreenOff": true,
+    "buttonManage": false,
+    "button": "menu",
+    "autoProfile": true,
+    "profileBattery": "saver",
+    "profileAc": "performance",
+    "lowWarn": 10,
+    "lowCrit": 2,
+    "lowAction": "hibernate",
+    "dimBattery": false,
+    "dimLevel": 40
+  }
+}
