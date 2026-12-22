@@ -55,6 +55,19 @@ filetype plugin indent on    " required
 
 
 " SETTINGS ---------------------------------------------------------------- {{{
+" Wayland clipboard provider
+let g:clipboard = {
+  \   'name': 'wl-clipboard',
+  \   'copy': {
+  \      '+': 'wl-copy --foreground --type text/plain',
+  \      '*': 'wl-copy --foreground --type text/plain',
+  \   },
+  \   'paste': {
+  \      '+': 'wl-paste --no-newline',
+  \      '*': 'wl-paste --no-newline',
+  \   },
+  \ }
+
 set termguicolors " set true color
 set laststatus=2 " set powerline
 colorscheme darcula " set theme
