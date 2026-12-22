@@ -46,3 +46,6 @@ idleTime=60000
 idleTime=300000
 suspendThenHibernate=false
 suspendType=1
+
+[Migration]
+MigratedProfilesToPlasma6=powerdevilrc

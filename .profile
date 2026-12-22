@@ -34,7 +34,7 @@ export GTK3_RC_FILES="$HOME/.config/gtk-3.0/settings.ini"
 export GTK_THEME=Flat-Remix-GTK-Blue-Dark
 
 
-export QT_QPA_PLATFORMTHEME="qt5ct"
+export QT_QPA_PLATFORMTHEME="qt6ct"
 export EDITOR=vim
 export VISUAL=vim
 export ENV_TYPE="work"

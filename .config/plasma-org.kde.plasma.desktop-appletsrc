@@ -17,9 +17,6 @@ location=0
 plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
-[Containments][1][Configuration]
-PreloadWeight=34
-
 [Containments][10][Applets][11][Configuration]
 PreloadWeight=42
 
@@ -82,12 +79,12 @@ immutability=1
 plugin=org.kde.plasma.digitalclock
 
 [Containments][2][Applets][20][Configuration]
-PreloadWeight=100
 popupHeight=500
 popupWidth=440
 
 [Containments][2][Applets][20][Configuration][Appearance]
-showSeconds=true
+fontWeight=400
+showSeconds=2
 
 [Containments][2][Applets][20][Configuration][ConfigDialog]
 DialogHeight=540
@@ -117,7 +114,6 @@ immutability=1
 plugin=org.kde.plasma.kickerdash
 
 [Containments][2][Applets][31][Configuration]
-PreloadWeight=100
 popupHeight=514
 popupWidth=655
 
@@ -145,7 +141,6 @@ plugin=org.kde.plasma.systemmonitor
 
 [Containments][2][Applets][33][Configuration]
 CurrentPreset=org.kde.plasma.systemmonitor
-PreloadWeight=100
 
 [Containments][2][Applets][33][Configuration][Appearance]
 chartFace=net.dfrost.bettercoloredtext
@@ -183,7 +178,6 @@ plugin=org.kde.plasma.systemmonitor
 
 [Containments][2][Applets][34][Configuration]
 CurrentPreset=org.kde.plasma.systemmonitor
-PreloadWeight=100
 
 [Containments][2][Applets][34][Configuration][Appearance]
 chartFace=net.dfrost.bettercoloredtext
@@ -230,7 +224,6 @@ plugin=org.kde.plasma.systemmonitor
 
 [Containments][2][Applets][35][Configuration]
 CurrentPreset=org.kde.plasma.systemmonitor
-PreloadWeight=100
 
 [Containments][2][Applets][35][Configuration][Appearance]
 chartFace=net.dfrost.bettercoloredtext
@@ -277,7 +270,6 @@ immutability=1
 plugin=org.kde.plasma.notifications
 
 [Containments][2][Applets][38][Configuration]
-PreloadWeight=100
 popupHeight=432
 popupWidth=324
 
@@ -285,15 +277,9 @@ popupWidth=324
 immutability=1
 plugin=org.kde.plasma.networkmanagement
 
-[Containments][2][Applets][39][Configuration]
-PreloadWeight=100
-
 [Containments][2][Applets][4]
 immutability=1
 plugin=org.kde.plasma.pager
-
-[Containments][2][Applets][4][Configuration]
-PreloadWeight=42
 
 [Containments][2][Applets][4][Configuration][ConfigDialog]
 DialogHeight=540
@@ -311,7 +297,6 @@ plugin=org.kde.plasma.systemmonitor
 
 [Containments][2][Applets][41][Configuration]
 CurrentPreset=org.kde.plasma.systemmonitor
-PreloadWeight=100
 
 [Containments][2][Applets][41][Configuration][Appearance]
 chartFace=net.dfrost.bettercoloredtext
@@ -352,23 +337,137 @@ plugin=org.kde.plasma.marginsseparator
 immutability=1
 plugin=org.kde.plasma.marginsseparator
 
-[Containments][2][Applets][6][Configuration]
+[Containments][2][Applets][7]
+activityId=
+formfactor=2
+immutability=1
+lastScreen=0
+location=3
+plugin=org.kde.plasma.systemtray
+popupHeight=480
+popupWidth=480
+wallpaperplugin=org.kde.image
+
+[Containments][2][Applets][7][Applets][10]
+immutability=1
+plugin=org.kde.plasma.vault
+
+[Containments][2][Applets][7][Applets][11]
+immutability=1
+plugin=org.kde.plasma.keyboardindicator
+
+[Containments][2][Applets][7][Applets][12]
+immutability=1
+plugin=org.kde.kdeconnect
+
+[Containments][2][Applets][7][Applets][13][Configuration]
 PreloadWeight=42
 
-[Containments][2][Applets][7]
+[Containments][2][Applets][7][Applets][14]
 immutability=1
-plugin=org.kde.plasma.systemtray
+plugin=org.kde.plasma.clipboard
 
-[Containments][2][Applets][7][Configuration]
-PreloadWeight=100
-SystrayContainmentId=8
+[Containments][2][Applets][7][Applets][15]
+immutability=1
+plugin=org.kde.plasma.volume
+
+[Containments][2][Applets][7][Applets][15][Configuration][General]
+migrated=true
+
+[Containments][2][Applets][7][Applets][16][Configuration]
+PreloadWeight=42
+
+[Containments][2][Applets][7][Applets][17]
+immutability=1
+plugin=org.kde.plasma.printmanager
+
+[Containments][2][Applets][7][Applets][18][Configuration]
+PreloadWeight=42
+
+[Containments][2][Applets][7][Applets][19]
+immutability=1
+plugin=org.kde.plasma.devicenotifier
+
+[Containments][2][Applets][7][Applets][22]
+immutability=1
+plugin=org.kde.plasma.nightcolorcontrol
+
+[Containments][2][Applets][7][Applets][22][Configuration]
+PreloadWeight=42
+
+[Containments][2][Applets][7][Applets][23]
+immutability=1
+plugin=org.kde.plasma.battery
+
+[Containments][2][Applets][7][Applets][24][Configuration]
+PreloadWeight=42
+
+[Containments][2][Applets][7][Applets][25]
+immutability=1
+plugin=org.kde.plasma.bluetooth
+
+[Containments][2][Applets][7][Applets][32]
+immutability=1
+plugin=org.kde.plasma.mediacontroller
+
+[Containments][2][Applets][7][Applets][32][Configuration]
+PreloadWeight=0
+
+[Containments][2][Applets][7][Applets][43]
+immutability=1
+plugin=org.kde.plasma.wacomtablet
+
+[Containments][2][Applets][7][Applets][44]
+immutability=1
+plugin=org.kde.plasma.weather
+
+[Containments][2][Applets][7][Applets][44][Configuration]
+configMigrated=true
+
+[Containments][2][Applets][7][Applets][44][Configuration][Appearance]
+showHumidityInTooltip=true
+showPressureInTooltip=true
+showWindInTooltip=true
+
+[Containments][2][Applets][7][Applets][44][Configuration][ConfigDialog]
+DialogHeight=540
+DialogWidth=720
+
+[Containments][2][Applets][7][Applets][44][Configuration][Units]
+pressureUnit=5022
+speedUnit=9000
+temperatureUnit=6001
+visibilityUnit=2007
+
+[Containments][2][Applets][7][Applets][44][Configuration][WeatherStation]
+placeDisplayName=Pisa, Italy, IT
+placeInfo=Pisa, Italy, IT|3170647
+provider=bbcukmet
+
+[Containments][2][Applets][7][Applets][47]
+immutability=1
+plugin=org.kde.plasma.cameraindicator
+
+[Containments][2][Applets][7][Applets][48]
+immutability=1
+plugin=org.kde.plasma.brightness
+
+[Containments][2][Applets][7][Applets][9][Configuration]
+PreloadWeight=42
+
+[Containments][2][Applets][7][ConfigDialog]
+DialogHeight=898
+DialogWidth=1139
+
+[Containments][2][Applets][7][General]
+extraItems=org.kde.plasma.vault,org.kde.plasma.keyboardindicator,org.kde.plasma.bluetooth,org.kde.kdeconnect,org.kde.plasma.clipboard,org.kde.plasma.volume,org.kde.plasma.mediacontroller,org.kde.plasma.battery,org.kde.plasma.printmanager,org.kde.plasma.devicenotifier,org.kde.plasma.wacomtablet,org.kde.plasma.weather,org.kde.plasma.brightness,org.kde.plasma.cameraindicator
+knownItems=org.kde.plasma.notifications,org.kde.plasma.vault,org.kde.plasma.networkmanagement,org.kde.plasma.keyboardindicator,org.kde.plasma.bluetooth,org.kde.kdeconnect,org.kde.kscreen,org.kde.plasma.clipboard,org.kde.plasma.volume,org.kde.plasma.mediacontroller,org.kde.plasma.battery,org.kde.plasma.manage-inputmethod,org.kde.plasma.printmanager,org.kde.plasma.keyboardlayout,org.kde.kupapplet,org.kde.plasma.devicenotifier,org.kde.plasma.weather,org.kde.plasma.brightness,org.kde.plasma.cameraindicator
+scaleIconsToFit=true
+shownItems=org.kde.plasma.volume,Fcitx,org.kde.plasma.weather
 
 [Containments][2][ConfigDialog]
 DialogHeight=91
 DialogWidth=1920
-
-[Containments][2][Configuration]
-PreloadWeight=34
 
 [Containments][2][General]
 AppletOrder=46;31;4;29;30;35;36;34;37;33;6;41;42;7;39;20;38;28
@@ -391,12 +490,6 @@ wallpaperplugin=org.kde.image
 immutability=1
 plugin=org.kde.plasma.icontasks
 
-[Containments][22][Applets][5][Configuration]
-PreloadWeight=42
-
-[Containments][22][Configuration]
-PreloadWeight=42
-
 [Containments][23]
 activityId=41a195c9-c751-49a2-97ec-971d28aac226
 formfactor=0
@@ -405,9 +498,6 @@ lastScreen=2
 location=0
 plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
-
-[Containments][23][Configuration]
-PreloadWeight=42
 
 [Containments][3][Configuration]
 PreloadWeight=42
@@ -436,158 +526,6 @@ PreloadWeight=52
 [Containments][4][Configuration]
 PreloadWeight=42
 
-[Containments][8]
-activityId=
-formfactor=2
-immutability=1
-lastScreen=0
-location=3
-plugin=org.kde.plasma.private.systemtray
-popupHeight=480
-popupWidth=480
-wallpaperplugin=org.kde.image
-
-[Containments][8][Applets][10]
-immutability=1
-plugin=org.kde.plasma.vault
-
-[Containments][8][Applets][10][Configuration]
-PreloadWeight=42
-
-[Containments][8][Applets][11]
-immutability=1
-plugin=org.kde.plasma.keyboardindicator
-
-[Containments][8][Applets][11][Configuration]
-PreloadWeight=47
-
-[Containments][8][Applets][12]
-immutability=1
-plugin=org.kde.kdeconnect
-
-[Containments][8][Applets][12][Configuration]
-PreloadWeight=62
-
-[Containments][8][Applets][13][Configuration]
-PreloadWeight=42
-
-[Containments][8][Applets][14]
-immutability=1
-plugin=org.kde.plasma.clipboard
-
-[Containments][8][Applets][14][Configuration]
-PreloadWeight=52
-
-[Containments][8][Applets][15]
-immutability=1
-plugin=org.kde.plasma.volume
-
-[Containments][8][Applets][15][Configuration]
-PreloadWeight=62
-
-[Containments][8][Applets][15][Configuration][General]
-migrated=true
-
-[Containments][8][Applets][16][Configuration]
-PreloadWeight=42
-
-[Containments][8][Applets][17]
-immutability=1
-plugin=org.kde.plasma.printmanager
-
-[Containments][8][Applets][17][Configuration]
-PreloadWeight=47
-
-[Containments][8][Applets][18][Configuration]
-PreloadWeight=42
-
-[Containments][8][Applets][19]
-immutability=1
-plugin=org.kde.plasma.devicenotifier
-
-[Containments][8][Applets][19][Configuration]
-PreloadWeight=100
-
-[Containments][8][Applets][22]
-immutability=1
-plugin=org.kde.plasma.nightcolorcontrol
-
-[Containments][8][Applets][22][Configuration]
-PreloadWeight=42
-
-[Containments][8][Applets][23]
-immutability=1
-plugin=org.kde.plasma.battery
-
-[Containments][8][Applets][23][Configuration]
-PreloadWeight=100
-
-[Containments][8][Applets][24][Configuration]
-PreloadWeight=42
-
-[Containments][8][Applets][25]
-immutability=1
-plugin=org.kde.plasma.bluetooth
-
-[Containments][8][Applets][25][Configuration]
-PreloadWeight=86
-
-[Containments][8][Applets][32]
-immutability=1
-plugin=org.kde.plasma.mediacontroller
-
-[Containments][8][Applets][32][Configuration]
-PreloadWeight=0
-
-[Containments][8][Applets][43]
-immutability=1
-plugin=org.kde.plasma.wacomtablet
-
-[Containments][8][Applets][43][Configuration]
-PreloadWeight=47
-
-[Containments][8][Applets][44]
-immutability=1
-plugin=org.kde.plasma.weather
-
-[Containments][8][Applets][44][Configuration]
-PreloadWeight=80
-configMigrated=true
-
-[Containments][8][Applets][44][Configuration][Appearance]
-showHumidityInTooltip=true
-showPressureInTooltip=true
-showWindInTooltip=true
-
-[Containments][8][Applets][44][Configuration][ConfigDialog]
-DialogHeight=540
-DialogWidth=720
-
-[Containments][8][Applets][44][Configuration][Units]
-pressureUnit=5022
-speedUnit=9000
-temperatureUnit=6001
-visibilityUnit=2007
-
-[Containments][8][Applets][44][Configuration][WeatherStation]
-source=bbcukmet|weather|Pisa, Italy, IT|3170647
-
-[Containments][8][Applets][9][Configuration]
-PreloadWeight=42
-
-[Containments][8][ConfigDialog]
-DialogHeight=898
-DialogWidth=1139
-
-[Containments][8][Configuration]
-PreloadWeight=42
-
-[Containments][8][General]
-extraItems=org.kde.plasma.vault,org.kde.plasma.keyboardindicator,org.kde.plasma.bluetooth,org.kde.kdeconnect,org.kde.plasma.clipboard,org.kde.plasma.volume,org.kde.plasma.mediacontroller,org.kde.plasma.battery,org.kde.plasma.printmanager,org.kde.plasma.devicenotifier,org.kde.plasma.wacomtablet,org.kde.plasma.weather
-knownItems=org.kde.plasma.notifications,org.kde.plasma.vault,org.kde.plasma.networkmanagement,org.kde.plasma.keyboardindicator,org.kde.plasma.bluetooth,org.kde.kdeconnect,org.kde.plasma.nightcolorcontrol,org.kde.kscreen,org.kde.plasma.clipboard,org.kde.plasma.volume,org.kde.plasma.mediacontroller,org.kde.plasma.battery,org.kde.plasma.manage-inputmethod,org.kde.plasma.printmanager,org.kde.plasma.keyboardlayout,org.kde.kupapplet,org.kde.plasma.devicenotifier
-scaleIconsToFit=true
-shownItems=org.kde.plasma.volume,Fcitx,org.kde.plasma.weather
-
 [ScreenMapping]
-itemsOnDisabledScreens=0,49c6e349-a1b4-4741-9ae3-313f34a54bf6,6,desktop:/kde_backup,desktop:/Creare un nuovo db da 0,desktop:/_usr_bin_plasmashell.1000.crash,desktop:/lorouter_data,desktop:/Hardware Report.pdf,desktop:/Create a mirror instance.pdf
-screenMapping=desktop:/lorouter_data,0,41a195c9-c751-49a2-97ec-971d28aac226,desktop:/kde_backup,0,41a195c9-c751-49a2-97ec-971d28aac226
+itemsOnDisabledScreens=0,49c6e349-a1b4-4741-9ae3-313f34a54bf6,6,desktop:/Hardware Report.pdf,desktop:/Create a mirror instance.pdf,desktop:/lorouter_data,desktop:/_usr_bin_plasmashell.1000.crash,desktop:/kde_backup,desktop:/Creare un nuovo db da 0
+screenMapping=desktop:/kde_backup,0,41a195c9-c751-49a2-97ec-971d28aac226,desktop:/lorouter_data,0,41a195c9-c751-49a2-97ec-971d28aac226
