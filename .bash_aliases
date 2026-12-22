@@ -1,12 +1,12 @@
 alias ls="ls -1 --color=auto"
 #alias vim="nvim"
-alias clipcopy="xclip -selection clipboard"
+alias clipcopy="wl-copy"
 alias dmount="udisksctl mount -b"
 alias dunmount='function _unmount_poweroff() { udisksctl unmount -b "$1"; udisksctl power-off -b "$1"; echo -e "off $1."; }; _unmount_poweroff'
 alias diff='function _mydiff() { diff -y --color=always "$1" "$2" | cat -n | grep -v -e "($"; }; _mydiff'
 alias confssh='vim $HOME/.ssh/config'
 alias i3conf='vim $HOME/.config/i3/config'
-alias loalias='cat $HOME/Develop/utils/tools/serverAliases | xclip -selection clipboard'
+alias loalias='cat $HOME/Develop/utils/tools/serverAliases | wl-copy'
 alias now="date +'%d%m%y-%H%M%S'"
 alias ssh="loalias && ssh"
 alias chromedart="chromium  --disable-web-security --user-data-dir=~/Develop/chromeTMP/ --remote-debugging-port=9666"
