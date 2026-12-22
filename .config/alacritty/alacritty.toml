@@ -1,12 +1,8 @@
-# Converted from ~/.config/terminator/config (default profile).
-# Tabs/splits/layouts are not supported by Alacritty: use tmux for those.
-
-live_config_reload = true
 
 [window]
 decorations = "None"          # terminator: borderless = True
 startup_mode = "Maximized"    # terminator: window_state = maximise
-opacity = 0.85                # terminator: background_darkness = 0.85 (needs a compositor)
+opacity = 0.95                # terminator: background_darkness = 0.85 (needs a compositor)
 dynamic_title = true
 
 [scrolling]
@@ -58,3 +54,9 @@ blue = "#729fcf"
 magenta = "#ad7fa8"
 cyan = "#34e2e2"
 white = "#eeeeec"
+
+[general]
+# Converted from ~/.config/terminator/config (default profile).
+# Tabs/splits/layouts are not supported by Alacritty: use tmux for those.
+
+live_config_reload = true
