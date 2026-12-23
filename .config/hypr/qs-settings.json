@@ -1,7 +1,7 @@
 {
   "monitors": {
     "eDP-1": "eDP-1,disable",
-    "DVI-I-1": "DVI-I-1,1920x1080@60.00,7680x0,1.00",
+    "DVI-I-1": "DVI-I-1,1920x1080@60.00,3840x0,1.00",
     "DVI-I-2": "DVI-I-2,1920x1080@60.00,5760x0,1.00"
   },
   "input": {
@@ -43,14 +43,14 @@
     "dbeaver-ce_dbeaver-ce"
   ],
   "recents": [
-    "org.kde.discover",
+    "libreoffice-startcenter",
     "obsidian_obsidian",
     "epp.package.jee",
     "org.kde.konsole",
-    "spotify",
+    "beepertexts",
+    "kitty",
     "brave-bfkhhpicndnmmndblmefhojgcmcfkcml-Default",
-    "thunderbird_thunderbird",
-    "teams-for-linux_teams-for-linux"
+    "thunderbird_thunderbird"
   ],
   "bar": {
     "order": [
@@ -128,7 +128,7 @@
     "clock24": true,
     "clockSeconds": false,
     "dateFormat": "ddd d MMM yyyy",
-    "primary": "DVI-I-1",
+    "primary": "DVI-I-2",
     "secondary": true,
     "autoColor": true,
     "shape": "single",
