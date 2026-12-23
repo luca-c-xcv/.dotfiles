@@ -38,3 +38,7 @@ export QT_QPA_PLATFORMTHEME="qt6ct"
 export EDITOR=vim
 export VISUAL=vim
 export ENV_TYPE="work"
+
+# LibreOffice falls back to the legacy "gen" backend on Hyprland (unknown DE);
+# force the Qt6 backend so it follows the qt6ct theme synced by Halcyon.
+export SAL_USE_VCLPLUGIN=qt6
